@@ -1,53 +1,74 @@
-# Hi, I'm Azhan 👋
+# Azhan Anggarajati
 
-**Value Creation @ [Whitespace Solutions](https://github.com/Whitespace-Solutions) | Advisor and Operator** · Jakarta, Indonesia
+**Lead, Advisor & Operator · Whitespace Solutions**
+Jakarta, Indonesia · [LinkedIn](https://www.linkedin.com/in/anggarajati/) · azhan.rabbani@whitespace.id
 
-I sit inside portfolio companies to run value creation mandates and M&A transactions.
+---
 
-Whitespace Solutions helps businesses find and act on their "whitespaces": the untapped or overlooked areas with real room for growth. We work with businesses at the moments that shape their future (raising capital, buying or selling a company, turning around performance, rebuilding how the business runs), and we stay to make the change happen.
+## Profile
 
-This GitHub is the systems and building side of that work: mapping end-to-end processes into clear requirements, then building working prototypes and internal tools with AI coding agents.
+Value creation and M&A practitioner. Embedded within portfolio companies to lead value creation mandates and execute M&A transactions on behalf of [Whitespace Solutions](https://github.com/Whitespace-Solutions), a firm that helps businesses identify and act on untapped areas of growth at defining moments: capital raising, acquisitions and divestments, performance turnarounds, and operating model redesign.
 
-### What I do
-- **Value creation:** operations turnarounds, organizational restructuring, transformation across operations, finance, sales, product and governance
-- **Transactions:** investment materials (IM, teaser), financial models (unit economics, valuations), due diligence (FDD, CDD, TDD, ODD)
-- **Systems and building:** process mapping, ERP and CRM implementation, prototypes and internal tools
+## Core Competencies
 
-### Selected work
-**Value creation**
-- **Security services contractor:** operations turnaround, organizational restructuring, sales toolkit, investment readiness, digital and AI enablement
-- **Modular pre-fab:** future-ready transformation across operations, finance, sales, product and governance
-- **Perfume retail:** new venture building
+| Area | Scope |
+|---|---|
+| Value Creation | Operations turnaround, organizational restructuring, cross-functional transformation (operations, finance, sales, product, governance) |
+| Transaction Advisory | Investment memoranda and teasers, financial modelling (unit economics, valuation), due diligence (FDD, CDD, TDD, ODD) |
+| Systems and Implementation | End-to-end process mapping, requirements definition, ERP and CRM implementation, internal tools and prototypes |
 
-**Transactions**
-- **Carbon project operator and land owner (Tbk):** equity fundraising, primary share issuance, USD 150mn (with EY-Parthenon)
-- **3PL joint venture** between three major local express players: undisclosed
-- **AI-enabled smart home startup:** equity fundraising, seed round, USD 1mn (with Northstar Ventures pre-Ares and TNB Aura)
+## Professional Experience
 
-### Experience
-| Role | Company | Period |
-|---|---|---|
-| Lead, Advisor & Operator | Whitespace Solutions | Aug 2023 to present |
-| Associate Consultant | Skha | Jan 2023 to Aug 2023 |
+### Whitespace Solutions
+**Lead, Advisor & Operator** · Aug 2023 to Present · Jakarta, Indonesia
 
-- **Whitespace Solutions:** founding team member (employee #2). Built the organization, culture and working cadence from the ground up. Lead the project teams on value creation mandates and M&A transactions, reporting to the Managing Director and Partner. Promoted to Lead in under a year.
-- **Skha:** built the bottom-up P&L for corporate benchmarking studies of UNVR.JK and one of its subsidiaries. Promoted to Associate less than a month after starting as an intern.
+- Lead project teams across pre- and post-acquisition value creation mandates; act as the main operator for portfolio companies.
+- Lead project teams across M&A transactions: investment materials (IM, teaser), financial models, and due diligence.
+- Report directly to the Managing Director and Partner.
+- Founding team member (employee #2); established the organization, culture, and working cadence.
+- Promoted to Lead within the first year.
 
-### Education
-**Institut Teknologi Bandung**, Bachelor of Science in Business, cum laude
-Senator at Kongres KM ITB (2020 to 2022), Menko Sospol at Kabinet KM ITB (2022), tutor at SBM ITB, business mentor at ITB InMove.
+### Skha
+**Associate Consultant** · Jan 2023 to Aug 2023 · Jakarta, Indonesia
 
-### What people say
-> "He consistently delivered high-quality work and has a strong ability to approach challenges thoughtfully and turn them into practical solutions."
->
-> <sub>Former direct report at Whitespace Solutions</sub>
+- Built the bottom-up P&L for a corporate benchmarking study of UNVR.JK.
+- Built the bottom-up P&L for a corporate benchmarking study of a UNVR.JK subsidiary.
+- Promoted from Intern to Associate within the first month.
 
-> "Regardless of a project's complexity / time constraints, he consistently delivers excellent results with perfect timing."
->
-> <sub>Former teammate</sub>
+## Selected Engagements
 
-### Reach me
-- 💼 [LinkedIn](https://www.linkedin.com/in/anggarajati/)
-- ✉️ azhan.rabbani@whitespace.id
+### Value Creation
 
-<sub>Most of my work lives in private client repos, so the contribution graph says more than the repo list.</sub>
+| Sector | Mandate |
+|---|---|
+| Security services contractor | Operations turnaround, organizational restructuring, sales toolkit, investment readiness, digital and AI enablement |
+| Modular pre-fabrication | Cross-functional transformation: operations, finance, sales, product, governance |
+| Perfume retail | New venture building |
+
+### Transactions
+
+| Sector | Transaction | Size | Alongside |
+|---|---|---|---|
+| Carbon project operator and land owner (Tbk) | Equity fundraising, primary share issuance | USD 150mn | EY-Parthenon |
+| Third-party logistics | Joint venture between three major local express players | Undisclosed | n/a |
+| AI-enabled smart home | Equity fundraising, seed round | USD 1mn | Northstar Ventures pre-Ares, TNB Aura |
+
+## Education
+
+### Institut Teknologi Bandung
+**Bachelor of Science in Business** · Cum laude
+
+- **Student government:** Menko Sospol (Coordinating Minister for Social and Political Affairs), Kabinet KM ITB, 2022; Senator, Kongres KM ITB, 2020 to 2022
+- **Teaching and mentoring:** Tutor, SBM ITB, 2020 to 2022; Business Mentor, ITB InMove, 2022
+- **Funding received:** Hult Prize at ITB, The Founders Lab, PKM-K Kemendikbud RI, The Greater Hub ITB
+
+## Contact
+
+| Channel | Detail |
+|---|---|
+| LinkedIn | [linkedin.com/in/anggarajati](https://www.linkedin.com/in/anggarajati/) |
+| Email | azhan.rabbani@whitespace.id |
+
+---
+
+<sub>Client work is maintained in private repositories.</sub>
